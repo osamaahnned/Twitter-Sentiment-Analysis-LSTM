@@ -109,13 +109,6 @@ Switching models:
 - Streamlit not using venv:
   - Run via the venv’s Python: `python -m streamlit run app/app.py`
 
-## 📤 Preparing for GitHub
-
-- A `.gitignore` is included (ignores venvs, caches, etc.).
-- Large model files can be excluded by uncommenting the lines under “Models” in `.gitignore` if you don’t want to push them.
-- Recommended commit structure:
-  - `app/`, `notebooks/`, code and configs always in Git.
-  - `models/` either kept locally, tracked with Git LFS, or re‑downloadable/reproducible.
 
 ---
 
