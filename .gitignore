@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.log
+
+# Virtual envs
+.venv/
+venv/
+env/
+.annvenv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit cache
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (keep large binaries out by default; comment out if you want to push)
+# models/*.h5
+# models/*.keras
+# models/*.pkl
+
