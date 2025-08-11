@@ -1,4 +1,4 @@
-# Twitter Sentiment Analysis — LSTM ☹️😐😊
+# Twitter Sentiment Analysis — LSTM 😊☹️😐
 
 A lightweight Streamlit app for classifying tweet sentiment using an LSTM model. It reproduces the exact training-time preprocessing so predictions are consistent and reliable.
 
